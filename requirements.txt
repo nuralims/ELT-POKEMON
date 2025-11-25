@@ -1,0 +1,4 @@
+pandasql
+jupyter
+dbt-core
+dbt-postgres

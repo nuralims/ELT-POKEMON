@@ -1,0 +1,16 @@
+name: "pokemon_etl"
+version: "1.0.0"
+config-version: 2
+
+profile: "pokemon_etl"
+
+model-paths: ["models"]
+
+models:
+  pokemon_etl:
+    staging:
+      +materialized: view
+      +schema: stg
+    marts:
+      +materialized: table
+      +schema: mart

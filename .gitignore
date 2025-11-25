@@ -1,0 +1,12 @@
+# Environment-specific configuration and transient artifacts
+config/
+logs/
+plugins/
+.env
+
+# dbt generated assets
+dbt/target/
+dbt/logs/
+
+# Python cache directories
+dags/__pycache__/

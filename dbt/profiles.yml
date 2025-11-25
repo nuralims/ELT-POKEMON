@@ -1,0 +1,12 @@
+pokemon_etl:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: host.docker.internal
+      user: airflow
+      password: airflow
+      port: 5434
+      dbname: pokemon
+      schema: public
+      threads: 4
